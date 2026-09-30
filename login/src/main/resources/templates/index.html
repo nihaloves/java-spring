@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<body>
+
+    <div class="container">
+
+        <form method="POST" action="/loginUser" class="card-1">
+
+            <input
+                type="text"
+                class="inp-text"
+                name="username"
+                placeholder="Username"
+                required
+            >
+
+            <input
+                type="password"
+                class="inp-text"
+                name="password"
+                placeholder="Password"
+                required
+            >
+
+            <input
+                type="submit"
+                class="inp-btn"
+                value="Log In"
+            >
+
+        </form>
+
+    </div>
+
+</body>
+</html>

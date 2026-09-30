@@ -1,0 +1,7 @@
+com\meta\login\database\DBConnection.class
+com\meta\login\service\UserService.class
+com\meta\login\User.class
+com\meta\login\repository\UserRepository.class
+com\meta\login\LoginApplication.class
+com\meta\login\service\UserService$UserServiceResult.class
+com\meta\login\UserController.class
