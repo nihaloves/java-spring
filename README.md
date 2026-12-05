@@ -1,1 +1,1 @@
-It was done for a session on JDBC in my college
+It was done during a workshop at our college
